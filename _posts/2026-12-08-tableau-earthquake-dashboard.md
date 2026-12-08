@@ -51,7 +51,9 @@ Some useful questions this dashboard can help answer include:
 - Which individual earthquakes had the largest recorded magnitude?
 - How does earthquake activity differ across broader global regions?
 
-<iframe seamless frameborder="0" src="https://public.tableau.com:9443/views/GlobalEarthquakeDashboard_17966343254500/GlobalEarthquakeTracker?:embed=yes&:display_count=yes&:showVizHome=no" width = '1090' height = '900'></iframe>
+<iframe seamless frameborder="0"
+src="https://public.tableau.com/views/GlobalEarthquakeDashboard_17966343254500/GlobalEarthquakeTracker?:embed=yes&:display_count=yes&:showVizHome=no"
+  width="1090" height="900"></iframe>
 
 ___
 
