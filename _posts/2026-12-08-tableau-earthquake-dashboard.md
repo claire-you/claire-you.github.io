@@ -53,7 +53,7 @@ Some useful questions this dashboard can help answer include:
 
 <iframe seamless frameborder="0"
   src="https://public.tableau.com/views/GlobalEarthquakeDashboard_17966343254500/GlobalEarthquakeTracker?:embed=yes&:display_count=yes&:showVizHome=no"
-  width="1620" height="1020"></iframe>
+  width="1090" height="900"></iframe>
 ___
 
 # 03. Insights <a name="insights"></a>
