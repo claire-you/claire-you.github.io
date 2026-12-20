@@ -7,37 +7,18 @@ tags: [SQL]
 <style>
 table {
   width: 100%;
-  border-collapse: separate;
-  border-spacing: 0;
-  border: 1px solid #3a3c42;
-  border-radius: 8px;
-  overflow: hidden;
+  border-collapse: collapse;
   margin: 1.5em 0;
   font-size: 0.95em;
 }
-table th {
-  background: #2a2c31 !important;
-  color: #1abc9c !important;
-  font-weight: 600;
-  padding: 0.7em 1em;
-  border: none !important;
-  border-bottom: 2px solid #1abc9c !important;
-}
-table td {
+table th, table td {
   background: transparent !important;
-  color: inherit !important;
+  color: #ffffff !important;
+  border: 1px solid #ffffff !important;
   padding: 0.65em 1em;
-  border: none !important;
-  border-bottom: 1px solid #33353b !important;
 }
-table tr:last-child td {
-  border-bottom: none !important;
-}
-table tbody tr:nth-child(even) td {
-  background: rgba(255, 255, 255, 0.03) !important;
-}
-table tbody tr:hover td {
-  background: rgba(26, 188, 156, 0.10) !important;
+table th {
+  font-weight: 700;
 }
 </style>
 
