@@ -22,9 +22,9 @@ This project uses SQL to address several questions of interest to a grocery stor
 
 - [01. The Data](#the-data)
 - [02. Data Quality Checks](#data-quality-checks)
-- [03. Building a Customer Summary](#03. Building a Customer Summary )
-- [04. Analysis](#04. Analysis)
-- [05. Summary & Next Steps](#05. Summary & Next Steps )
+- [03. Building a Customer Summary](#building-a-customer-summary)
+- [04. Analysis](#analysis)
+- [05. Summary & Next Steps](#summary-next-steps)
 
 
 
@@ -78,7 +78,7 @@ from
 
 ___
 
-# 03. Building a Customer Summary 
+# 03. Building a Customer Summary <a name="building-a-customer-summary"></a> 
 
 Several questions need customer-level figures, so I calculate them first and store them in a temporary table.
 
@@ -125,7 +125,7 @@ from
 
 ___
 
-# 04. Analysis
+# 04. Analysis <a name="analysis"></a> 
 
 ## Which product areas drive sales?
 
@@ -275,7 +275,7 @@ Customers who received either mailer signed up more often than the control group
 
 ___
 
-# 05. Summary & Next Steps 
+# 05. Summary & Next Steps <a name="summary-next-steps"></a> 
 
 SQL made it possible to combine data spread across different tables and answer business questions that no single table could answer on its own.
 
