@@ -42,7 +42,7 @@ ___
 
 Before analysing, I check for duplicate customers and missing data, as either would silently skew later numbers.
 
-```ruby
+```sql
 -- Is customer_details one row per customer?
 select
   customer_id,
