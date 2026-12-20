@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Finding Prime Numbers Using Python
-image: "img/posts/prime-finder-image.png"
+image: "posts/prime-finder-image.png"
 tags: [Python]
 ---
 
