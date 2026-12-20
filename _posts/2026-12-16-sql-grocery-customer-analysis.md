@@ -5,19 +5,26 @@ image: "/posts/sql-grocery-image.png"
 tags: [SQL]
 ---
 <style>
-table {
+table:not(#t) {
   width: 100%;
   border-collapse: collapse;
   margin: 1.5em 0;
   font-size: 0.95em;
 }
-table th, table td {
+table:not(#t) thead, table:not(#t) tbody, table:not(#t) tfoot,
+table:not(#t) tr, table:not(#t) tr:nth-child(n), table:not(#t) tr:hover,
+table:not(#t) th, table:not(#t) td {
   background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+table:not(#t) th, table:not(#t) td {
   color: #ffffff !important;
   border: 1px solid #ffffff !important;
   padding: 0.65em 1em;
 }
-table th {
+table:not(#t) th {
   font-weight: 700;
 }
 </style>
