@@ -20,7 +20,7 @@ This project uses SQL to address several questions of interest to a grocery stor
 
 # Table of Contents
 
-- [01. The Data](#01. The Data)
+- [01. The Data](#01. The Data <a name="the-data"></a>)
 - [02. Data Quality Checks](#02. Data Quality Checks )
 - [03. Building a Customer Summary](#03. Building a Customer Summary )
 - [04. Analysis](#04. Analysis)
