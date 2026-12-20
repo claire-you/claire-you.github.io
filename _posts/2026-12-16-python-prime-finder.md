@@ -55,10 +55,10 @@ def prime_finder(n):
 
 Each pass of the loop has four steps:
 
-1. Find the smallest remaining number with `min()`. Every smaller prime has already removed its multiples, so this number must be prime.
-2. Build a set of its multiples.
-3. Remove the smallest number from the set and add it to the list.
-4. Remove all of those multiples at once with `difference_update`.
+    1. Find the smallest remaining number with `min()`. Every smaller prime has already removed its multiples, so this number must be prime.
+    2. Build a set of its multiples.
+    3. Remove the smallest number from the set and add it to the list.
+    4. Remove all of those multiples at once with `difference_update`.
 
 I use `min()` instead of `pop()` because sets are unordered, so `pop()` does not guarantee the smallest value will come out first.
 
