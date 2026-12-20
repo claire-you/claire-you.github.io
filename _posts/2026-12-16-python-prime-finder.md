@@ -10,9 +10,13 @@ This Python program finds all the prime numbers between 2 and an upper bound cho
 # Table of Contents
 
 [00. Project Overview](#project-overview)
+
 [01. The Data Structures](#data-structures)
+
 [02. The Function](#the-function)
+
 [03. Handling User Input](#user-input)
+
 [04. Efficiency and Learnings](#learnings)
 
 ___
