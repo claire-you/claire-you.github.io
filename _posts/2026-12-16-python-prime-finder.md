@@ -1,8 +1,8 @@
 ---
 layout: post
 title: Finding Prime Numbers Using Python
-image: "/posts/prime-finder-image.png"
-tags: [Python, Data Structures]
+image: "img/posts/prime-finder-image.png"
+tags: [Python]
 ---
 
 This Python program finds all the prime numbers between 2 and an upper bound chosen by the user.
@@ -20,6 +20,7 @@ ___
 # 00. Project Overview <a name="project-overview"></a>
 
 A prime number is a whole number greater than 1. Its only divisors are 1 and itself. Instead of testing each number for divisors, this program works by elimination. Take the smallest remaining number, which must be prime, and remove all its multiples.
+
 ___
 
 # 01. The Data Structures <a name="data-structures"></a>
